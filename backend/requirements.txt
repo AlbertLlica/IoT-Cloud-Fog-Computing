@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+google-cloud-storage
+google-cloud-bigquery
+# Forza instalación CPU-only de PyTorch para evitar dependencias CUDA gigantes en el contenedor.
+torch==2.3.1+cpu
+torchvision==0.18.1+cpu
+torchaudio==2.3.1+cpu
+--extra-index-url https://download.pytorch.org/whl/cpu
+# Versión estable de Ultralytics compatible con torch 2.3.x
+ultralytics==8.1.30
