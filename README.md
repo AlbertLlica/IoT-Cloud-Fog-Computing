@@ -118,4 +118,4 @@ El archivo `variables.tf` define parámetros clave como:
 
 3.  **Ejecutar Simulación Local**:
     *   Iniciar simulador Edge: `python edge/sensor_simulator.py`
-    *   Iniciar procesador Fog: `python fog/fog_processor.py`
+    *   Iniciar procesador Fog: `MQTT_HOST=... MQTT_USERNAME=... MQTT_PASSWORD=... python fog/fog_processor.py`

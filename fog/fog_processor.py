@@ -13,11 +13,11 @@ TOPIC = "test/cloud"
 SENSORS_EXPECTED = {"s1", "s2", "s3", "s4"}
 COOLDOWN_SECONDS = 60
 
-# HiveMQ Cloud credentials (must match Flutter client)
-BROKER_HOST = "03d896a2cb6f46c395725f2b3b926264.s1.eu.hivemq.cloud"
+# HiveMQ Cloud: credenciales por variables de entorno (MQTT_HOST, MQTT_USERNAME, MQTT_PASSWORD)
+BROKER_HOST = os.environ["MQTT_HOST"]
 BROKER_PORT = 8883
-BROKER_USERNAME = "albert"
-BROKER_PASSWORD = "Al102030"
+BROKER_USERNAME = os.environ["MQTT_USERNAME"]
+BROKER_PASSWORD = os.environ["MQTT_PASSWORD"]
 CLIENT_ID = "fog-processor"
 
 # BigQuery config (hardcoded per solicitud)
